@@ -1,3 +1,17 @@
+// toutes les libreries
+#include <Arduino.h>
+#include "PinChangeInt.h"
+#include "Pins.h"
+#include "mode.h"
+#include "Command.h"
+#include "BalanceCar.h"
+#include "Rgb.h"
+#include "Ultrasonic.h"
+#include "voltage.h"
+
+
+
+
 //Execute les modes différents de l'usine comme Obstacle
 void functionMode()
 {
