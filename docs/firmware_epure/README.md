@@ -12,6 +12,7 @@
 unsigned long start_prev_time = 0;
 boolean carInitialize_en = true;
 
+// Ici on a plusieurs mode inutile pour nous, on peux donc supprimer plusieurs d'entre eux.
 void functionMode()
 {
   switch (function_mode)
