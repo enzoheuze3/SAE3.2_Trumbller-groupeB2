@@ -1,10 +1,4 @@
-/*
- * @Description: In User Settings Edit
- * @Author: your name
- * @Date: 2019-09-12 14:51:36
- * @LastEditTime: 2019-10-11 16:39:57
- * @LastEditors: Please set LastEditors
- */
+
 #include <Arduino.h>
 #include "PinChangeInt.h"
 #include "Pins.h"
